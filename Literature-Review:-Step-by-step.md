@@ -1,9 +1,10 @@
 # STEP 1: BIBLIOGRAPHIC SEARCH
-1.1. Process
+## Process
 - Research question structure PICO
 - Terms Tesauro
-1.2. Logic (Operators)
-1.3. Multidatabase strategies
+
+## Logic (Operators)
+## Multidatabase strategies
 
 # STEP 2: REVISION METHOD
 ## Systematic review 
@@ -11,10 +12,13 @@
 - Other systematic review tools/techniques: https://www.youtube.com/watch?v=pA1giA5_VLM&list=PLZxLx91wOpzGZWfk7POI196xVDGMDqovd&index=11
 
 ## Mapping
-- Mapeo de la literatura: https://www.youtube.com/watch?v=pA1giA5_VLM&ab_channel=%23Yosigopublicando
+- Mapeo de la literatura - herramientas online: https://www.youtube.com/watch?v=pA1giA5_VLM&ab_channel=%23Yosigopublicando
+(Citation Chaser, Lens.org, Connected papers, Open knowledge map)
 > El mapeo (mediante software) es solo una de las formas de revisar la literatura. Para cualquier revisión es interesante seguir algún protocolo (PRISMA, etc.)._
 - Vosviewer: https://youtu.be/enMzRsdx3h0
 > Artículo con un ejemplo de uso de VosViewer bien descrito: https://dialnet.unirioja.es/servlet/articulo?codigo=8331944
+- Bibliometrix: https://www.youtube.com/watch?v=nGalqId6vG4&list=PLZxLx91wOpzGZWfk7POI196xVDGMDqovd&index=8
+
 
 ## Others
 - Right Review: https://pubmed.ncbi.nlm.nih.gov/35314349/
@@ -26,5 +30,9 @@
 - Mendeley
 
 # STEP 4: 
+
+# SOME COURSES THAT I FOUND HELPFUL
+## Técnicas esenciales para preparar una revisión de la literatura: https://www.youtube.com/watch?v=iS3SbpYf98o
+
 
 
