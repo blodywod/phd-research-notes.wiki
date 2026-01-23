@@ -18,6 +18,7 @@
 - Vosviewer: https://youtu.be/enMzRsdx3h0
 > Artículo con un ejemplo de uso de VosViewer bien descrito: https://dialnet.unirioja.es/servlet/articulo?codigo=8331944
 - Bibliometrix: https://www.youtube.com/watch?v=nGalqId6vG4&list=PLZxLx91wOpzGZWfk7POI196xVDGMDqovd&index=8
+> Bullet-point instructions: https://github.com/torressalinas/repositorio-de-guiones/wiki/An%C3%A1lisis-sistem%C3%A1ticos-y-revisiones-de-la-literatura-cient%C3%ADfica-con-Bibliometrix---BiblioShiny
 
 
 ## Others
